@@ -14,6 +14,7 @@ Want to contribute? Thanks! Use the [[Requirements Template | requirements-templ
 
 * [[Server Requirements | server-requirements]]
 * [[Accessibility Requirements | Accessibility-Requirements]]
+* [[Navigation Requirements | Navigation-Requirements]]
 
 ## User Stories
 Please use the User Story Template to submit user stories and link them here.
