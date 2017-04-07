@@ -21,6 +21,6 @@ Please use the User Story Template to submit user stories and link them here.
 
 * [[View Public Website | user-story:-view-public-website]]
 * [[Favorites | user-story:-Favorites]]
-* [[View Public Website | user-story:-view-public-website]]
-* [[View Public Website | user-story:-view-public-website]]
-* [[View Public Website | user-story:-view-public-website]]
+* [[Poetry Events | user-story:-Poetry-Events]]
+* [[Search Parameters | user-story:-Search-Parameters]]
+* [[Watch Spoken Word Videos | user-story:-Watch-Spoken-Word-Videos]]
