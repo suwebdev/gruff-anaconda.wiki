@@ -20,7 +20,7 @@ Want to contribute? Thanks! Use the [[Requirements Template | requirements-templ
 Please use the User Story Template to submit user stories and link them here.
 
 * [[View Public Website | user-story:-view-public-website]]
-* [[Favorites | user-story:Favorites]]
+* [[Favorites | user-story:-Favorites]]
 * [[View Public Website | user-story:-view-public-website]]
 * [[View Public Website | user-story:-view-public-website]]
 * [[View Public Website | user-story:-view-public-website]]
