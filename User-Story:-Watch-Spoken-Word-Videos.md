@@ -1,4 +1,4 @@
-**Story:** As a User, I want to watch videos of spoken word poetry segments and submit my own videos for possible viewing on the site.
+**Story:** As a Developer, I want to put together a library of spoken word poetry videos segments and allow users to submit their own videos to be featured on the site.
 
 **Estimated Size:** ???
 
