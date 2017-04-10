@@ -1,8 +1,8 @@
-**Story:** As a Developer, I need tools to put together a video archive so users can submit and watch spoken word poetry segments.
+**Story:** As a content team member, I need to put together an archive of spoken word poetry videos so users can watch them.
 
 **Estimated Size:** ???
 
 **Acceptance Criteria:**
 
-* Developer has a collection of spoken word poetry videos that they can make available for viewing on the website.
-* Developer has a system that allows users to upload videos of their own spoken word segments.
+* Member has a collection of spoken word poetry videos that they can make available for viewing on the website.
+
