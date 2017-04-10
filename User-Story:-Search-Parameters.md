@@ -5,4 +5,4 @@
 **Acceptance Criteria:**
 
 * Users can utilize a filter system when searching on the website.
-* Users can filter by author, country of origin, year written, subject, rating, and style of poem.
+
