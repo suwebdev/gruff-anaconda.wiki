@@ -1,6 +1,6 @@
 **Story:** As a user, I want to read information about the poets, so that I can learn about my favorite authors.
 
-**Estimated Size:** 
+**Estimated Size:** Large
 
 **Acceptance Criteria:**
 
