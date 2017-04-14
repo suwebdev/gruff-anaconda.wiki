@@ -1,6 +1,6 @@
 **Story:** As a user, I want to have a login, so that I can have my own personal account.
 
-**Estimated Size:** 
+**Estimated Size:** Large
 
 **Acceptance Criteria:**
 
