@@ -1,6 +1,6 @@
 **Story:** As a user, I want to see new content uploaded daily, so that I can read new poetry regularly.
 
-**Estimated Size:** 
+**Estimated Size:** Medium
 
 **Acceptance Criteria:**
 
