@@ -1,6 +1,6 @@
 **Story:** As a User, I want to be able to pick favorite poems and access that list whenever I want.
 
-**Estimated Size:** ???
+**Estimated Size:** Medium
 
 **Acceptance Criteria:**
 
