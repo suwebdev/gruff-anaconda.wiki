@@ -1,6 +1,6 @@
 **Story:** As a user, I want to have a login, so that I can have my own personal account.
 
-**Estimated Size:** Large
+**Estimated Size:** Large (Jay)
 
 **Acceptance Criteria:**
 
