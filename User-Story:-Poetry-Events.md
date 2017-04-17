@@ -1,6 +1,6 @@
 **Story:** As a User, I want to be informed about poetry events near a certain area.
 
-**Estimated Size:** ???
+**Estimated Size:** Large
 
 **Acceptance Criteria:**
 
