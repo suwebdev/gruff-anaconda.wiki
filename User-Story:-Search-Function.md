@@ -1,6 +1,6 @@
 **Story:** As a user, I want to be able to search for poetry, so that I can find specific poems and images.
 
-**Estimated Size:** Small
+**Estimated Size:** Small (Jay)
 
 **Acceptance Criteria:**
 
